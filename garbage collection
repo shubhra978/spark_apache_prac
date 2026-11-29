@@ -1,0 +1,4 @@
+garbage data is created while spark performs shuffling, caching, optimisation.
+Garbage collection or GC is done in JVM memory to free up used memory for future actions.
+
+FC is of multiple types
