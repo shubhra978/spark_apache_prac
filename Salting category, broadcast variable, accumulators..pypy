@@ -1,5 +1,21 @@
 Salting is a procedure to remove skewness in dataframe while appling any kind of transformation.
 
+Broadcast variable: Broadcast variable is a read only variable which is cached in each worker node in a cluster to share efficient, static data with every task.
+Instead of serialising and copying data which will increasy memory consumption and performance optimisation using value() method
+example: 
+define a broadcast variable and call it with value()
+map_value = (
+  1:'food'
+  2: 'clothes'
+)
+map_value.value()
+
+accumulators:
+
+
+#salting examples:
+--------------------
+
 from pyspark.sql.functions import *
 from pyspark.sql.types import *
 
