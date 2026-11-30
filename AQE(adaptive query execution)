@@ -12,5 +12,6 @@ minimise skewness by breaking up bigger partition into small chunks during execu
 
 applying required filters before joining to minimise data size and apply boradcast join
 
+
 (example: sparks normal joins are expensive if used which are mostly merger sort join. 
 AQE helps in minimising the size of the data set to a small chunk to apply broadcast join with the large dataset)
