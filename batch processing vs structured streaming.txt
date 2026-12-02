@@ -10,3 +10,7 @@ Mostly done on bounded data
 works in historical data, latency in minutes to hours
 complexity is low, doesnt have fault tolerance
 Example: ELT, hitorical data analysis
+
+Main concept of streaming is same as batch processing, but in streaming the data flows in micro batches and it gets proessed in that moment, whereas in case of batch processing its awas get stored for a period and then the processing starts.
+
+old way of streaming was dividing the streaming data in a sequence of RDD micro batches and structured streaming is processing unbounded data in  a table format for better scaling, optmization.
