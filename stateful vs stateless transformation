@@ -1,0 +1,7 @@
+Stateful transformation: in stateful transformation, the workers or executor nodes executes the jobs in batches while retaining the intermediate results and store it in db.It actually
+requires latency and storage space to perform the transformation. example: drop_duplicates()
+
+Stateless transformation: in stateless transformation, the workers or executor nodes executes the jobs in batches but doesnt store intermediate results.
+it is fast and performs jobs in lower latency without using memory. Example: map(), filter()
+
+
