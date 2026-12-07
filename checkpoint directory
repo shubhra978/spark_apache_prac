@@ -7,3 +7,5 @@ metadata: it sores the query id which runs the streaming query across restart
 
 
 we have to implement the process time with trigger function() under  the writestream() function which will work on every file and write after every time as per the trigerr is mentioned
+
+we can also use .start() or stop() for starting and stopping the streaming job 
