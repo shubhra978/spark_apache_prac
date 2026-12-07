@@ -4,3 +4,6 @@ Sources: sources consist of source specific data and from which repository the n
 offset: it assigns a index value for each jobs, which separates each job with a batch number. it also stores the address of the current an dprevious job
 commits: Commits ensures if there are any failed jobs or any errors it will rerun the previous job and then the current one
 metadata: it sores the query id which runs the streaming query across restart 
+
+
+we have to implement the process time with trigger function() under  the writestream() function which will work on every file and write after every time as per the trigerr is mentioned
