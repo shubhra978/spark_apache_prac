@@ -1,3 +1,0 @@
-Output modes in spark are of two types:
-complete(): coomplete mode always return all the results when we append new records in the table
-update(): update mode returns the updated records when we append new values in the table
