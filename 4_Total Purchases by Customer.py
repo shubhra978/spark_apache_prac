@@ -11,6 +11,5 @@ df_result = spark.read.format('csv')\
 
 df_result =df_result.groupBy("customer_id").agg(sum("purchase_amount").alias("total_purchase")).orderBy(asc("customer_id"))
 
-
 # Display the final DataFrame using the display() function.
 display(df_result)
