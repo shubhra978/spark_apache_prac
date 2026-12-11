@@ -1,6 +1,6 @@
 Repartition:
 Repartitioning increases or decreases size of partition
-repartionng shuffles the jobs between clusters
+repartionng shuffles the jobs between clusters and is expensive
 used for fixing upstreaming of data skew
 
 Coalesce:
