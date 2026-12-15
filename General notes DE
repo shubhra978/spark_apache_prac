@@ -1,0 +1,14 @@
+Every Data Lifecycle follows the same lifecycle
+
+Data generation: the application from where the data is getting generated
+(can be from a food app, its customer reviews, order specification,food images etc) Example: postgres
+
+Storage: Storage can be the cloud storage where the raw data is getting stored. 
+This step involves in all the five stages because data gets generated and stored in each step
+
+Ingestion:
+
+Transformation:
+
+Serving:
+
