@@ -1,0 +1,3 @@
+spark connect is a procedure of using local notebooks or code editor to connect to spark clusters/executor and perform job operation as per requriement
+we write our unresolved logcal plan in our notebook and connect to our spark cluster via gcr protocol or spark api to run our jobs
+We also get our result via same gcr protocol from spark cluster. nowadays that opensource spark cluster or env is kknown as databricks
