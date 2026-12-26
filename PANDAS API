@@ -1,0 +1,17 @@
+pandas api: Using Pandas we can actually execute spark jobs and work on clusters. The udf architecture involves writing of pandas logic in local notebook
+which will spawn nodes and tasks will be performed so there are two forms of architecture
+
+
+python udf + pyspark:
+------------------
+row by row execution
+function calling for every rows
+involves heavy serialisation and deserialisation ( it means conversion of object to byes and bytes to object )
+
+pandas udf + pyspark (vector + pyspark):
+-------------------------------------
+this functions are performed by apache arrow
+
+columnar to arrow format
+function calling is minimum for every batches not for rows 
+transform in batches (10k records each minimum) 
