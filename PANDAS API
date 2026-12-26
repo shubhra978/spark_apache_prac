@@ -1,5 +1,5 @@
 pandas api: Using Pandas we can actually execute spark jobs and work on clusters. The udf architecture involves writing of pandas logic in local notebook
-which will spawn nodes and tasks will be performed so there are two forms of architecture
+which will spawn a separate jvm along with the python instruction by executor nodes and tasks will be performed so there are two forms of architecture
 
 
 python udf + pyspark:
