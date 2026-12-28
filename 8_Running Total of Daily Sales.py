@@ -7,6 +7,7 @@ df_result.show()
 #Calculate Total Sales and Average Order Value by Customer
 from pyspark.sql.functions import sum, avg
 
+
 df_result = orders.groupBy("customer_id")\
           .agg(sum("order_value").alias("total_sales")\
             ,avg("order_value").alias("avg_order_value"))  
