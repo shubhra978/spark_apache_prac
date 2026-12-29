@@ -4,6 +4,7 @@ w = Window.orderBy("order_date").rowsBetween(Window.unboundedPreceding,Window.cu
 df_result = daily_sales.withColumn("running_total", sum("sales").over(w))
 df_result.show()
 
+
 #Calculate Total Sales and Average Order Value by Customer
 from pyspark.sql.functions import sum, avg
 
