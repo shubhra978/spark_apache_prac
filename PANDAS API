@@ -15,3 +15,9 @@ this functions are performed by apache arrow
 columnar to arrow format
 function calling is minimum for every batches not for rows 
 transform in batches (10k records each minimum) 
+
+there are 4 types of pandas udf:
+series to series
+iterator series to iterator series 
+multiple iterator series to iterator series
+series to scalar
