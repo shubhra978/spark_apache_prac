@@ -17,9 +17,22 @@ OPTIMIZE:
 3. Write/compute cost is low
 4. Doesnt reorganize or sort the files
 
+code: (ZORDER BY <column name>)
+
 
 Z-Order:
 1. It  doesnt work as an explicit function rather than together with optimize. It helps in reorganize the small file commits in the large file.
 2. Amount of skipping data is high
 3. Write/Computation cost is high
 4. Reorganize and sort the the dataset using z-order curve
+
+code: (OPTIMIZE <column name>)
+
+LIQUID CLUSTERNING (new feature)
+----------------------------------
+1. its mostly used to create logical clusters which can be further used for transformation for large amount of data
+2. mostly used to eliminate skewness
+3. to tackle high cardinality in the table
+code: (USING DELTA CLUSTER BY <column name>)
+
+
